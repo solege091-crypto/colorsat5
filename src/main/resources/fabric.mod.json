@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "colorsat",
+  "version": "${version}",
+  "name": "Color Saturation",
+  "description": "Ayarlanabilir renk doygunluğu (saturation) efekti. Aç/kapat ve slider ile ayar.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.colorsat.ColorSatClient"] },
+  "mixins": ["colorsat.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
